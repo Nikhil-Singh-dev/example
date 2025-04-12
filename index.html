@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Dropdown</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropbtn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        .dropdown-content img {
+            width: 50px;
+            height: 50px;
+            margin: 5px;
+            cursor: pointer;
+            vertical-align: middle;
+        }
+        .dropdown-content div {
+            padding: 5px;
+            display: flex;
+            align-items: center;
+        }
+        .dropdown-content div:hover {
+            background-color: #ddd;
+        }
+        .big-image {
+            margin-top: 50px;
+            width: 500px;
+            height: 400px;
+            display: block;
+            margin-left: auto;
+            margin-right: 50px;
+            border: 0.1px solid #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="dropdown">
+        <button class="dropbtn">Select an Image</button>
+        <div class="dropdown-content" id="imageList">
+            <!-- Images will be inserted here dynamically -->
+        </div>
+    </div>
+    <img id="bigImage" class="big-image" src="aiyoga1.jpg" alt="Selected Image">
+
+    <script>
+        const images = [
+            { src: "yoga1.jpg", name: "Red Image" },
+            { src: "yoga5.jpg", name: "Green Image" },
+            { src: "yoga3.jpg", name: "Blue Image" }
+        ];
+
+        const dropdownContent = document.getElementById("imageList");
+        const dropbtn = document.querySelector(".dropbtn");
+        const bigImage = document.getElementById("bigImage");
+
+        images.forEach(image => {
+            let item = document.createElement("div");
+            let img = document.createElement("img");
+            let text = document.createElement("span");
+
+            img.src = image.src;
+            text.textContent = image.name;
+            item.appendChild(img);
+            item.appendChild(text);
+            
+            item.addEventListener("click", () => {
+                bigImage.src = image.src;
+                dropbtn.textContent = image.name;
+                dropdownContent.style.display = "none";
+            });
+            dropdownContent.appendChild(item);
+        });
+
+        dropbtn.addEventListener("click", () => {
+            dropdownContent.style.display = dropdownContent.style.display === "block" ? "none" : "block";
+        });
+    </script>
+</body>
+</html>

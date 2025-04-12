@@ -1,0 +1,72 @@
+const poses = [
+    {
+      name: "Tadasana", 
+      image: "images/tadasana.png",
+      keypoints: [
+        { x: 300, y: 100, score: 1.0, name: 'nose' },
+        { x: 295, y: 120, score: 1.0, name: 'left_eye' },
+        { x: 305, y: 120, score: 1.0, name: 'right_eye' },
+        { x: 290, y: 130, score: 1.0, name: 'left_ear' },
+        { x: 310, y: 130, score: 1.0, name: 'right_ear' },
+        { x: 300, y: 180, score: 1.0, name: 'left_shoulder' },
+        { x: 300, y: 180, score: 1.0, name: 'right_shoulder' },
+        { x: 300, y: 230, score: 1.0, name: 'left_elbow' },
+        { x: 300, y: 230, score: 1.0, name: 'right_elbow' },
+        { x: 300, y: 280, score: 1.0, name: 'left_wrist' },
+        { x: 300, y: 280, score: 1.0, name: 'right_wrist' },
+        { x: 300, y: 350, score: 1.0, name: 'left_hip' },
+        { x: 300, y: 350, score: 1.0, name: 'right_hip' },
+        { x: 295, y: 450, score: 1.0, name: 'left_knee' },
+        { x: 305, y: 450, score: 1.0, name: 'right_knee' },
+        { x: 295, y: 550, score: 1.0, name: 'left_ankle' },
+        { x: 305, y: 550, score: 1.0, name: 'right_ankle' },
+      ]
+    },
+    {
+      name: "Vrikshasana",  
+      image: "images/vrikshasana.png",
+      keypoints: [
+        { x: 300, y: 100, score: 1.0, name: 'nose' },
+        { x: 295, y: 120, score: 1.0, name: 'left_eye' },
+        { x: 305, y: 120, score: 1.0, name: 'right_eye' },
+        { x: 290, y: 130, score: 1.0, name: 'left_ear' },
+        { x: 310, y: 130, score: 1.0, name: 'right_ear' },
+        { x: 300, y: 180, score: 1.0, name: 'left_shoulder' },
+        { x: 300, y: 180, score: 1.0, name: 'right_shoulder' },
+        { x: 300, y: 230, score: 1.0, name: 'left_elbow' },
+        { x: 300, y: 230, score: 1.0, name: 'right_elbow' },
+        { x: 300, y: 280, score: 1.0, name: 'left_wrist' },
+        { x: 300, y: 280, score: 1.0, name: 'right_wrist' },
+        { x: 300, y: 350, score: 1.0, name: 'left_hip' },
+        { x: 300, y: 350, score: 1.0, name: 'right_hip' },
+        { x: 295, y: 450, score: 1.0, name: 'left_knee' },
+        { x: 305, y: 400, score: 1.0, name: 'right_knee' },
+        { x: 295, y: 550, score: 1.0, name: 'left_ankle' },
+        { x: 305, y: 500, score: 1.0, name: 'right_ankle' },
+      ]
+    },
+    {
+      name: "Bird-Dog Pose",
+      image: "images/bird_dog.png",
+      keypoints: [
+        { x: 200, y: 150, score: 1.0, name: 'nose' },
+        { x: 190, y: 160, score: 1.0, name: 'left_eye' },
+        { x: 210, y: 160, score: 1.0, name: 'right_eye' },
+        { x: 180, y: 170, score: 1.0, name: 'left_ear' },
+        { x: 220, y: 170, score: 1.0, name: 'right_ear' },
+        { x: 180, y: 250, score: 1.0, name: 'left_shoulder' },
+        { x: 220, y: 250, score: 1.0, name: 'right_shoulder' },
+        { x: 130, y: 350, score: 1.0, name: 'left_elbow' },
+        { x: 270, y: 350, score: 1.0, name: 'right_elbow' },
+        { x: 100, y: 450, score: 1.0, name: 'left_wrist' },
+        { x: 300, y: 450, score: 1.0, name: 'right_wrist' },
+        { x: 200, y: 350, score: 1.0, name: 'left_hip' },
+        { x: 220, y: 350, score: 1.0, name: 'right_hip' },
+        { x: 150, y: 450, score: 1.0, name: 'left_knee' },
+        { x: 250, y: 450, score: 1.0, name: 'right_knee' },
+        { x: 150, y: 550, score: 1.0, name: 'left_ankle' },
+        { x: 250, y: 550, score: 1.0, name: 'right_ankle' },
+      ]
+    }
+  ];
+  
